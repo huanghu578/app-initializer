@@ -1,6 +1,6 @@
 [package]
 name = "app-initializer"
-version = "0.1.1"
+version = "0.1.3"
 edition = "2021"
 description = "A robust, atomic initializer for desktop apps (especially Windows MSIX) to manage AppData resources."
 license = "MIT OR Apache-2.0"
